@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    font-family: "Nunito", sans-serif;
+
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(90deg,#f0f2f5,#b9ccde);
+}
+
+#login-container {
+    width: 700px;
+    height: 60vh;
+    margin: 20vh auto;
+    padding: 30px;
+    background-color: #f4f3f396;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    
+}
+
+#title{
+    text-align: left;
+    margin-top: 10px;
+    color: #000000;
+    font-size: 35px;
+    margin-left: 75px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#social-button{
+    gap: 15px;
+    margin-bottom: 20px;
+    display: flex;
+
+}
+
+.social-icon{
+    width: 30px;
+    height: 30px;
+    padding: 5px;
+    background-color: rgb(215, 215, 215);
+    cursor: pointer;
+    transition: transform 0.3s;
+    border-radius: 10px;
+    color: black
+}
+.social-icon:hover{
+    transform: scale(1.1);
+}
+
+a{
+    text-decoration: none;
+}
+
+
+input[type="text"], input[type="password"]{
+    border: 1px solid #ccc;
+    padding: 5px;
+    border-radius: 13px;
+    font-size: 16px;
+    height: 37px;
+    width: 40%;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+input[type="text"]:focus, input[type="password"]:focus{
+    box-shadow: 0 0 5px rgba(76, 125, 175, 0.5);
+    transition: 0.3s;
+
+}
+
+.login-button{
+    width: 30%;
+    padding: 10px;
+    background-color: #4c7daf;
+    color: white;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    transform: translateX(15%);
+}
+
+.login-button:hover{
+    background-color: #3b5a7a;
+}
+
+#facebook{
+    background-color: #3b5998;
+    color: white;
+}
+
+#google{
+    background-color: #db4437;
+    color: white;
+}
+
+#X-twitter{
+    background-color: #000000;
+    color: white;
+}
+
+#right-container{
+    margin-top: -345px;
+    width: 50vh;
+    background: linear-gradient(90deg, rgb(55, 155, 221), rgb(77, 77, 244));
+    padding: 40px;
+    height: 53vh;
+    margin-left: auto;
+    border-radius: 25px;
+}
+
+#signup-button{
+    background-color: #ffffff;
+    border: none;
+    color: #4c7daf;
+    font-weight: bold;
+    border-radius: 15px;
+    width: 40%;
+    padding: 10px;
+    cursor: pointer;
+    margin-left: 10vh;
+    margin-top: 2vh;
+}
+
+#signup-button:hover{
+    background: #d0d0d0;
+    transition: 0.2s ease;
+}
+#login-container {
+    position: relative;
+    min-height: 60vh;
+}
+
+#right-container {
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    top: auto;
+}
+
+#form-container {
+    transition: opacity 0.3s ease;
+}
+
+
+#login-container.swap {
+    flex-direction: row-reverse;
+}
+
+#form-container, #right-container {
+    transition: all 0.6s ease;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="login-container">
+        <h2 id="title">Login</h2>
+        <div id="social-button">
+            <span id="with-text" style="font-weight: bold;">Or login with:</span>
+            <a href="#" class="social-icon" id="facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" id="google"><i class="fab fa-google"></i></a>
+            <a href="#" class="social-icon" id="X-twitter"><i class="fab fa-x-twitter"></i></a>
+        </div>
+
+        <form id="form-container">
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <label for="username" style="font-weight: bold"> Username</label><br>
+                <input type="text" id="username" name="username" placeholder="Enter Username" required><br>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-key"></i>
+                <label for="password" style="font-weight: bold"> Password</label><br>
+                <input type="password" id="password" name="password" placeholder="Enter Password" required><br>
+            </div>
+            <button type="submit" class="login-button" onclick="LoginFunc(event)">Login</button>
+        </form>
+
+        <div id="right-container">
+            <i class="fa-solid fa-user-astronaut" style="font-size:25px; color: white;">Mysite</i><br><br>
+            <h2 id="AccessText" style="color:white">Hello, Friend!</h2>
+            <span id="Bio" style="color:white">Enter your personal details and start journey with us</span><br><br>
+            <button id="signup-button" onclick="SignUpButton()">Sign Up</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
